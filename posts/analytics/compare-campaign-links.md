@@ -2,6 +2,8 @@
 
 Comparing two links can help you learn which message or placement drew more attention. The comparison is useful only when you know what differed, what stayed the same, and what the measurement actually counted. Without that context, a small difference can look more meaningful than it is.
 
+> **Key idea:** Compare links only after defining what changed and making the comparison conditions clear.
+
 ## Start with a clear question
 
 Decide what you want to learn before looking at the results. Are you comparing two headlines, checking whether a printed poster is being noticed, or deciding which channel deserves another update? A specific question helps you choose the right links and avoid changing several things at once.
@@ -16,7 +18,14 @@ If you have reliable impression data and it is appropriate to use, compare click
 
 ## Change one main factor
 
-When testing a message, change one main element at a time: a title, image, or call to action. If the audience, time, wording, and destination all change together, you will not know which difference mattered. Keep notes about the version each link represents, and use consistent tracking labels so results do not become mixed.
+Use a simple sequence for a fair test:
+
+1. **Choose one variable** to change, such as a headline or image.
+2. **Hold the other conditions steady**, including the audience, destination, and time window.
+3. **Label each version consistently** so the results stay separate.
+4. **Record what changed** before you compare the results.
+
+If the audience, time, wording, and destination all change together, you will not know which difference mattered.
 
 Check that both links lead to working pages and use the same measurement method. Previews, repeated visits, and automated checks may affect recorded clicks depending on the system. Read the dashboard’s definition before comparing results, and make sure you are using the same timezone and time window for both links.
 

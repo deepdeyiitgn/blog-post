@@ -2,6 +2,8 @@
 
 Links arrive through email, social posts, group chats, QR codes, and direct messages. Most are ordinary, but an unexpected request can be made to look familiar. Take a moment to check whether the sender, the message, and the destination make sense together before entering a password or sharing information.
 
+> **Key idea:** A familiar logo or secure-connection icon cannot prove that a link is legitimate.
+
 ## Read the address carefully
 
 When an address is visible, look at the actual domain rather than relying on a logo, button color, or display name. Notice misspellings, extra words, unusual separators, and domains that resemble a familiar brand without matching it. On a phone, a long address may be shortened in the interface, so use the browser’s address view if you need to inspect the complete domain.
@@ -24,6 +26,11 @@ Do not download unexpected files or approve browser notifications just because a
 
 ## Make link checks a habit
 
-Before opening an unexpected link, ask: Was I expecting this message? Does the request fit the sender? Does the destination domain match the service I meant to use? Can I reach the same page through a bookmark or official app?
+Before opening an unexpected link, check:
+
+- **Expectation:** Was I expecting this message?
+- **Sender:** Does the request fit the person or organization?
+- **Destination:** Does the domain match the service I meant to use?
+- **Safer route:** Can I reach the same page through a bookmark or official app?
 
 A link preview or checker can add context, but it cannot guarantee that a page is safe. Use it as one clue. A short pause and a separate verification route are often more reliable than trusting a familiar-looking logo.

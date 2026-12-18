@@ -2,6 +2,8 @@
 
 A QR code that scans on a laptop screen may still fail on a poster, menu, or event card. Printing changes the size, contrast, surface, and lighting conditions. Use the final artwork and, when possible, a physical proof to check the complete experience before producing a large batch.
 
+> **Key idea:** Test the printed code and its destination as one complete experience before approving the batch.
+
 ## Confirm the destination first
 
 Open the address encoded in the code and follow any redirect to the final page. Check that the page is current, mobile-friendly, and available without an unexpected sign-in or app installation. If the destination is tied to a short link, confirm that the link owner can keep it active for as long as the printed material will be used.
@@ -18,13 +20,13 @@ Check the surrounding text too. Tell readers what the code opens, such as “Vie
 
 Before approving a batch, confirm:
 
-- The code points to the correct current destination.
-- The page loads and reads well on a phone.
-- The printed size suits the expected distance.
-- The contrast and quiet border remain clear.
-- No fold, crop, logo, or decoration covers important patterns.
-- A fallback address and short explanation are included.
-- More than one phone can scan a physical proof.
+- **Destination:** the code opens the correct, current page.
+- **Mobile:** the page loads and reads well on a phone.
+- **Size:** the printed code suits the expected distance.
+- **Contrast:** the quiet border and pattern remain clear.
+- **Artwork:** no fold, crop, logo, or decoration covers key patterns.
+- **Fallback:** a short explanation and readable address are included.
+- **Proof:** more than one phone scans the physical sample.
 
 After printing, scan one copy from the actual material under ordinary lighting. If the first proof fails, pause the batch and fix the artwork or destination before distributing more copies.
 
