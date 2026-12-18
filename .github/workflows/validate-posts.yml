@@ -1,0 +1,32 @@
+name: Validate blog contribution
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  validate:
+    name: Validate manifest and Markdown
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the trusted validator from the target branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: validator
+          persist-credentials: false
+
+      - name: Check out proposed files as data only
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: proposal
+          persist-credentials: false
+
+      - name: Validate the proposal
+        run: python3 validator/scripts/validate_posts.py --base validator --source proposal

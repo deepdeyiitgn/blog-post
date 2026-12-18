@@ -1,0 +1,41 @@
+name: Generate merged post credits
+
+on:
+  pull_request_target:
+    types: [closed]
+
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: blog-post-credit-sync-main
+  cancel-in-progress: false
+
+jobs:
+  sync-credits:
+    if: github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the trusted main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Generate credits from the merged PR author
+        id: credits
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          MERGE_SHA: ${{ github.event.pull_request.merge_commit_sha }}
+        run: python3 scripts/sync_credits.py
+
+      - name: Commit generated credits
+        if: steps.credits.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add credits.json
+          git commit -m "chore: record merged blog post credits"
+          git push origin HEAD:main

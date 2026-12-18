@@ -1,0 +1,15 @@
+[
+  {
+    "id": "1000000000",
+    "title": "A sample QuickLink Blog post",
+    "slug": "demo/example-post",
+    "subtitle": "An illustrative article record; the production site ignores the demo folder.",
+    "year": 2026,
+    "month": 10,
+    "date": 4,
+    "hour": 13,
+    "minute": 0,
+    "second": 0,
+    "path": "/demo/posts/welcome.md"
+  }
+]
