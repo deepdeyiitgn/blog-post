@@ -1,11 +1,29 @@
 # Compare Campaign Links Fairly
 
-Comparing two links can help you learn which message or placement drew more attention. The comparison is only useful when you know what differed and what stayed the same.
+Comparing two links can help you learn which message or placement drew more attention. The comparison is useful only when you know what differed, what stayed the same, and what the measurement actually counted. Without that context, a small difference can look more meaningful than it is.
 
-Use a consistent time window and make sure both links had a similar chance to be seen. A link shared for a full week cannot be compared directly with one posted for an afternoon without explaining the difference. Record the channel, date range, and any major changes to the audience or message.
+## Start with a clear question
 
-Change one main factor at a time when you are trying to learn from a test. If the copy, image, audience, and destination all change together, it is difficult to know which change mattered. Small, clear experiments are easier to repeat and interpret.
+Decide what you want to learn before looking at the results. Are you comparing two headlines, checking whether a printed poster is being noticed, or deciding which channel deserves another update? A specific question helps you choose the right links and avoid changing several things at once.
 
-Decide what success means before viewing the results. Clicks may be useful for measuring attention, while completed actions or reader feedback may better match another goal. Avoid calling a small difference decisive when the sample is limited or conditions were uneven.
+Write down the expected result and the time period. If you are testing a message, keep the destination and audience as similar as possible. If you are comparing channels, make clear that the people who see each channel may be different. A useful test narrows the explanation; it does not guarantee a perfect experiment.
 
-Write down what you learned and what you would change next. That record helps the next campaign build on evidence rather than memory. Treat the result as guidance for a future choice, not a guarantee that the same message will perform identically everywhere.
+## Keep the opportunity comparable
+
+A link shared for a full week had more time to receive visits than one posted for an afternoon. A message sent to a large audience may receive more clicks than a similar message shown to a small group. Record the date range, channel, approximate exposure when available, and any major changes in distribution.
+
+If you have reliable impression data and it is appropriate to use, compare clicks relative to exposure rather than looking only at totals. If you do not have that information, do not invent a denominator. Report the raw count with its limitation and avoid calling it a direct measure of preference.
+
+## Change one main factor
+
+When testing a message, change one main element at a time: a title, image, or call to action. If the audience, time, wording, and destination all change together, you will not know which difference mattered. Keep notes about the version each link represents, and use consistent tracking labels so results do not become mixed.
+
+Check that both links lead to working pages and use the same measurement method. Previews, repeated visits, and automated checks may affect recorded clicks depending on the system. Read the dashboard’s definition before comparing results, and make sure you are using the same timezone and time window for both links.
+
+## Make a measured decision
+
+Choose what success means before you interpret the outcome. Clicks can show attention; a completed registration or useful feedback may be a better measure for another goal. If one version receives only a small number of visits, treat the difference as an early signal rather than a decisive result.
+
+Keep a short record of what you changed and what you learned. Repeat the comparison when the audience or context is different instead of assuming the result will hold everywhere. Use only the data needed for the decision, respect privacy, and do not treat aggregated traffic as proof of an individual person’s actions.
+
+Fair comparisons are less about finding a winner and more about learning which next step is worth trying.

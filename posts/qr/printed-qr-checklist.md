@@ -1,11 +1,35 @@
 # A QR Code Checklist for Printed Materials
 
-A test on a laptop screen is not enough for a code that will be printed. Use the final artwork and, when possible, a physical proof to check the full experience.
+A QR code that scans on a laptop screen may still fail on a poster, menu, or event card. Printing changes the size, contrast, surface, and lighting conditions. Use the final artwork and, when possible, a physical proof to check the complete experience before producing a large batch.
 
-Before sending a file to print, confirm the destination page and the exact QR code linked to it. Scan the code on different phones, check that the page loads on mobile, and make sure the action is still current. If the code points to a redirect, verify that the redirect reaches the intended destination.
+## Confirm the destination first
 
-Review the artwork at its final size. Keep a clear border around the code, preserve strong contrast, and avoid putting decorative elements over its finder patterns. Check that the surrounding text explains why someone should scan it. A readable fallback address can help when a camera has difficulty.
+Open the address encoded in the code and follow any redirect to the final page. Check that the page is current, mobile-friendly, and available without an unexpected sign-in or app installation. If the destination is tied to a short link, confirm that the link owner can keep it active for as long as the printed material will be used.
 
-Consider the physical conditions: glossy surfaces can reflect light, a code near a fold may distort, and a poster viewed from a distance needs larger modules. Try scanning under ordinary lighting from the distance people will use.
+Scan the code from the final artwork, then compare the result with the destination you intended. It is easy to attach the right design to the wrong event page during a last-minute revision. Keep the destination in the print approval notes so another reviewer can verify it independently.
 
-After printing, scan one copy from the actual material. Keep a note of the destination and print version so a later replacement can be checked against the correct source. A few minutes of proofing can prevent an entire batch from directing people to an outdated page.
+## Review the printed design
+
+Keep the code large enough for the expected scanning distance and leave its blank border clear. Maintain strong contrast between the pattern and background. Avoid folds, curved surfaces, glossy reflections, and decorative details placed over the corner patterns. If the material will be viewed from far away, test from that distance instead of assuming the code will scan.
+
+Check the surrounding text too. Tell readers what the code opens, such as “View the schedule” or “Read the safety guide.” A readable short address gives people another way to reach the page if a camera cannot scan the code. Make sure the fallback address is correct and not too small to read.
+
+## Use a pre-print checklist
+
+Before approving a batch, confirm:
+
+- The code points to the correct current destination.
+- The page loads and reads well on a phone.
+- The printed size suits the expected distance.
+- The contrast and quiet border remain clear.
+- No fold, crop, logo, or decoration covers important patterns.
+- A fallback address and short explanation are included.
+- More than one phone can scan a physical proof.
+
+After printing, scan one copy from the actual material under ordinary lighting. If the first proof fails, pause the batch and fix the artwork or destination before distributing more copies.
+
+## Plan for changes later
+
+A printed code can outlive the campaign it was made for. Assign an owner to the destination and record the print date, version, and intended audience. Review active materials before a page moves or a short link is retired. If the destination changes, update the page in a way that still serves people holding an older print.
+
+A few minutes of proofing can prevent a whole batch from directing visitors to the wrong place. Treat the QR code and the page it opens as one experience, and test both before the material leaves the printer.
