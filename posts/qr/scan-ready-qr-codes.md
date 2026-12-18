@@ -1,11 +1,32 @@
 # Make QR Codes Easier to Scan
 
-A QR code has one job: let a camera read it reliably. A clean, high-contrast design usually does that better than a heavily decorated one. Keep the code dark on a light background, and leave the blank border around it clear.
+A QR code has one job: let a camera read it reliably and send a person to the right place. A decorative design may look polished on a screen but still fail on a printed card or under dim lighting. Start with clarity, then add styling only when it does not interfere with scanning.
 
-Choose a printed size that fits the viewing distance. A code on a small table card can be compact; a poster meant to be scanned from across a room needs larger modules. There is no single size for every surface, so test a physical proof at the distance people will actually stand.
+## Keep the code readable
 
-If you add a logo or change the colors, keep the changes modest. Do not cover the corner finder patterns, and do not rely on color combinations with weak contrast. Save a version with enough resolution for the final print size instead of stretching a tiny image.
+Use strong contrast between the code and its background. A dark pattern on a light, plain surface is usually easier for cameras to read than a low-contrast or busy design. Leave the blank border around the code clear. That quiet area helps the camera distinguish the code from nearby text, borders, and artwork.
 
-Test the final artwork from more than one phone if possible. Try the real material, lighting, and distance. Confirm that the scan reaches the correct page and that the page is usable on a phone. A QR code can scan perfectly while its destination still has a problem.
+Avoid covering the corner finder patterns with a logo or illustration. If you add a mark in the center, keep it small and test the final artwork on more than one device. Do not rely on color alone to separate the code from the background; some colors that look different to a person may be difficult for a camera to distinguish.
 
-For a public event, include a readable short address near the code. That gives people another way to reach the page when their camera cannot scan it.
+Choose the size for the actual viewing distance. A code on a table card can be smaller than one on a wall that people scan from across a room. There is no single size that works for every placement, so print a proof at the final size and scan it from the distance your audience will use.
+
+## Check the destination too
+
+A successful scan is only the first step. Confirm that the code leads to the intended page, that any redirect finishes correctly, and that the page is readable on a phone. If the QR code points to a short link, check that the short link is still active and that the destination has not changed.
+
+Think about the whole path a visitor will follow. Does the page load without requiring an unexpected app? Is the next action clear? Can a person return to the event information if they opened the page by mistake? A code can be technically readable while the destination experience remains confusing.
+
+## Test the final version
+
+Do not test only the design file on a laptop. Scan a physical proof if the code will be printed. Try more than one phone when possible, use ordinary indoor lighting, and check the likely angle and distance. Test on the paper, screen, or surface that will actually be used; glare and texture can affect scanning.
+
+A simple review can catch common problems:
+
+- Confirm the encoded address and final destination.
+- Preserve the quiet border and high contrast.
+- Keep logos and decoration away from important patterns.
+- Scan at the final size, from the expected distance.
+- Check the destination on mobile data and Wi-Fi.
+- Include a readable short address as a fallback.
+
+For a public event, explain what the code opens. A label such as “View the event schedule” is more helpful than “Scan me.” When people know what to expect, they can make a better decision about whether to scan. A little testing before publication can prevent a code from sending visitors to an outdated page or leaving them unable to continue.
