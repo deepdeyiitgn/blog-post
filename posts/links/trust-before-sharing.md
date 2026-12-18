@@ -2,6 +2,8 @@
 
 A short link is convenient because it is easy to type, remember, and fit on a poster or in a message. That convenience has a trade-off: the shortened address usually hides most of the destination. A reader may not know whether it leads to a guide, a sign-in page, a file download, or a completely different site. A few small checks and a clear explanation make that hand-off easier to trust.
 
+> **Key idea:** Because a short link hides its destination, verify the final page and explain what readers will find.
+
 ## Check the full destination
 
 Open the short link yourself before sending it. Let every redirect finish, then inspect the final page and address. Confirm that the page is the one you intended, the domain is spelled correctly, and the page behaves as expected on a phone as well as a computer. If the service provides a destination preview, use it as an extra clue, but still open the destination directly when the link matters.
@@ -22,6 +24,12 @@ Consider who can edit the short link and whether it should remain active indefin
 
 ## A quick sharing check
 
-Before you publish, ask: Does the final page match the description? Is the destination domain expected? Can a reader verify the message independently? Does the page request only appropriate information? Is the link still current?
+Before you publish, use this quick check:
+
+- **Destination:** Does the final page match the description?
+- **Domain:** Is the destination domain expected?
+- **Verification:** Can a reader check the message independently?
+- **Information:** Does the page ask only for appropriate details?
+- **Freshness:** Is the link still current?
 
 A short link should make a useful destination easier to reach. A clear description, an independent check, and a little maintenance help readers decide whether it belongs in their conversation.

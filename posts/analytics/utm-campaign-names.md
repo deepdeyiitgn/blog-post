@@ -2,15 +2,26 @@
 
 UTM parameters label where a visit came from and which campaign brought it in. They are useful when a team wants to compare channels or understand which message brought people to a page. Their value depends on consistency. If one post uses “Spring Launch” and another uses “spring_launch,” a report may treat them as two separate campaigns even though the team meant the same thing.
 
+> **Key idea:** UTM data is useful only when everyone uses the same names for the same things.
+
 ## Give each field one job
 
-A common starting point uses three fields. The source names the platform or partner, such as a newsletter or a social network. The medium describes the channel type, such as email, social, or print. The campaign identifies the initiative, such as a product announcement or seasonal guide. A content label can distinguish two versions of a message when that comparison is useful.
+A common setup has three fields and one optional label:
+
+- **Source:** the platform or partner, such as a newsletter or social network.
+- **Medium:** the channel type, such as email, social, or print.
+- **Campaign:** the initiative, such as a product announcement or seasonal guide.
+- **Content (optional):** a label for comparing two versions of a message.
 
 Before creating several links, write down what each field means for your project. If “source” sometimes means the platform and sometimes means the person who sent a message, the results will be hard to compare. A short shared guide helps teammates choose the same values.
 
 ## Choose a small naming convention
 
-Lowercase words, a consistent separator, and a predictable date style reduce accidental duplicates. Keep names descriptive enough to recognize later, but avoid internal shorthand that only one person understands. For example, a team might use source “newsletter,” medium “email,” and campaign “summer-reading-guide.” The values should answer a reporting question, not reproduce the entire message.
+Lowercase words, a consistent separator, and a predictable date style reduce accidental duplicates. Keep names descriptive enough to recognize later, but avoid internal shorthand that only one person understands. For example, a team might use source “newsletter,” medium “email,” and campaign “summer-reading-guide.”
+
+`utm_source=newsletter&utm_medium=email&utm_campaign=summer-reading-guide`
+
+The values should answer a reporting question, not reproduce the entire message.
 
 Use a content label only when you need to distinguish creative versions or placements. If every link receives a different label without a clear comparison in mind, reports become noisy. Decide in advance whether “header,” “footer,” “image-a,” or “image-b” will help someone make a real decision.
 

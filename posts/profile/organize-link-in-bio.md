@@ -2,9 +2,18 @@
 
 A profile link often gives visitors only a few seconds to decide what to do. A long list of equal-looking buttons makes that choice harder. Start by choosing the one action that matters most right now, then make the rest of the page support that goal.
 
+> **Key idea:** Pick one primary action, label it clearly, and make the whole page easy to use on a phone.
+
 ## Put the main action first
 
-The priority might be reading a new article, checking an event schedule, contacting your team, or visiting a shop. Give that destination the clearest position and a label that explains what happens after a tap. “Read the event guide” tells a visitor more than “Click here.” If the priority changes during a launch or event, update the page and remove outdated announcements.
+Choose one main outcome before arranging the page:
+
+- **Read:** open a new article or project update.
+- **Attend:** check an event schedule or registration page.
+- **Contact:** reach your team through the right channel.
+- **Explore:** visit a shop or another useful destination.
+
+Give the primary link the clearest position and a label that explains what happens after a tap. “Read the event guide” tells a visitor more than “Click here.” If the priority changes during a launch or event, update the page and remove outdated announcements.
 
 Do not make every destination sound urgent. If all buttons compete for attention, the visitor has no obvious path. A clear first action, followed by a few useful alternatives, is usually easier to scan on a small screen.
 

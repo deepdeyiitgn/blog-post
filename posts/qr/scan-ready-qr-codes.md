@@ -2,6 +2,8 @@
 
 A QR code has one job: let a camera read it reliably and send a person to the right place. A decorative design may look polished on a screen but still fail on a printed card or under dim lighting. Start with clarity, then add styling only when it does not interfere with scanning.
 
+> **Key idea:** A QR code is ready only when the final artwork scans reliably and opens the right mobile page.
+
 ## Keep the code readable
 
 Use strong contrast between the code and its background. A dark pattern on a light, plain surface is usually easier for cameras to read than a low-contrast or busy design. Leave the blank border around the code clear. That quiet area helps the camera distinguish the code from nearby text, borders, and artwork.
@@ -22,11 +24,11 @@ Do not test only the design file on a laptop. Scan a physical proof if the code 
 
 A simple review can catch common problems:
 
-- Confirm the encoded address and final destination.
-- Preserve the quiet border and high contrast.
-- Keep logos and decoration away from important patterns.
-- Scan at the final size, from the expected distance.
-- Check the destination on mobile data and Wi-Fi.
-- Include a readable short address as a fallback.
+- **Confirm the destination** encoded in the code.
+- **Preserve contrast** and leave the quiet border clear.
+- **Keep decoration away** from important patterns.
+- **Scan the final size** from the expected distance.
+- **Test the mobile page** on Wi-Fi and mobile data.
+- **Include a fallback address** people can type.
 
 For a public event, explain what the code opens. A label such as “View the event schedule” is more helpful than “Scan me.” When people know what to expect, they can make a better decision about whether to scan. A little testing before publication can prevent a code from sending visitors to an outdated page or leaving them unable to continue.

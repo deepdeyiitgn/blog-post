@@ -2,6 +2,8 @@
 
 A link depends on two things: a network connection and a destination that is available. If readers may be in a low-signal area, travelling, or working through an outage, plan how they can still find the most important information. A useful fallback does not need to copy an entire website; it needs to help someone continue safely.
 
+> **Key idea:** Offline readiness means testing what actually remains available without a connection.
+
 ## Put essential context beside the link
 
 Include the details a person may need before opening the page. For an event, that could be the date, start time, location, and a contact route. For a guide, a short summary can help someone decide whether to save it for later. Keep the information concise and avoid putting sensitive details in a public message.
@@ -16,7 +18,12 @@ Set expectations clearly. Say whether a saved copy includes images, whether a fo
 
 ## Test the fallback on a real device
 
-Before relying on a cached page or downloaded file, test it with connectivity turned off. Open the information, follow any internal links, and check whether the text remains readable. Then restore the connection and verify that the live page still opens and the saved information is not misleading.
+Use this short offline test before relying on a saved copy:
+
+1. **Turn off connectivity** on the device.
+2. **Open the saved page or file** and follow its important links.
+3. **Check what still works**, including text, images, and forms.
+4. **Restore the connection** and confirm the live destination is current.
 
 Test more than the happy path. Try a slow connection, close and reopen the browser, and check whether the saved version still appears. If a refresh fails, explain how to retry and whether any unsent form data will remain. A retry button should not erase a person’s work or sign them out unexpectedly.
 
